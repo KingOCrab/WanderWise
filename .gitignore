@@ -1,0 +1,42 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# PyInstaller build files
+build/
+dist/
+*.spec.bak
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Application logs and generated exports
+logs/
+*.log
+exports/*
+!exports/.gitkeep
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/

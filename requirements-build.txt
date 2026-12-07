@@ -1,0 +1,3 @@
+# Install all runtime dependencies plus the Windows executable packager.
+-r requirements.txt
+pyinstaller>=6.0

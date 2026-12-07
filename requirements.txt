@@ -1,0 +1,5 @@
+# Runtime dependencies for WanderWise.
+folium>=0.16.0
+reportlab>=4.0.0
+Pillow>=10.0.0
+# Tkinter and sqlite3 are included with the standard Windows Python installer.
